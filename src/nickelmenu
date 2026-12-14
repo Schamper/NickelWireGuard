@@ -1,0 +1,1 @@
+menu_item :main :WireGuard :cmd_output :10000:/bin/sh /mnt/onboard/.adds/wg/wg.sh
